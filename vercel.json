@@ -4,6 +4,7 @@
     "buildCommand": "npm run build",
     "devCommand": "npm run start",
     "routes": [
+        { "src": "/searchIndex.json", "headers": { "Cache-Control": "public, max-age=31536000, immutable" }, "continue": true },
         { "src": "/wiki/home/?", "status": 308, "headers": { "Location": "/pt/" } },
         { "src": "/wiki/(.*)", "status": 308, "headers": { "Location": "/pt/$1" } },
         { "handle": "filesystem" },

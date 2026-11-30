@@ -55,6 +55,8 @@ const UI_STRINGS_EN = {
   backlinkShowAll: "See all",
   backlinkOther: "Other pages",
   tocMobile: "On this page",
+  searchHint: "Or browse the indices:",
+  searchUnavailable: "The search did not load. Try again.",
 };
 
 // The same extra strings for Portuguese pages, from .env (the template's
@@ -64,6 +66,8 @@ function uiStringsPt() {
     backlinkShowAll: process.env.UI_BACKLINK_SHOW_ALL || "Ver todas",
     backlinkOther: process.env.UI_BACKLINK_OTHER || "Outras páginas",
     tocMobile: process.env.UI_TOC_MOBILE || "Nesta página",
+    searchHint: process.env.UI_SEARCH_HINT || "Ou percorra os índices:",
+    searchUnavailable: process.env.UI_SEARCH_UNAVAILABLE || "A busca não carregou. Tente de novo.",
   };
 }
 

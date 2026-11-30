@@ -1,4 +1,8 @@
-<script defer src="https://unpkg.com/lucide@latest"></script>
+{#- Audit, round 2 (2026-11-30): the full Lucide library came from
+    unpkg "@latest" (unpinned, 120 KB compressed) for three visible icons.
+    /scripts/lex-icons.js carries the eleven icons the template uses, from
+    lucide-static 1.84.0, with the same createIcons() call. -#}
+<script defer src="/scripts/lex-icons.js?v={{meta.buildDate|isoDate}}"></script>
 <script defer>
   document.addEventListener('DOMContentLoaded', () => {
     lucide.createIcons({

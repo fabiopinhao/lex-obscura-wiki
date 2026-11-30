@@ -1,3 +1,7 @@
+{#- Lex Obscura (audit, round 2): Luxon only formats the created/updated dates,
+    which the site does not show; without them it was a blocking script for
+    nothing. -#}
+{%- if meta.timestampSettings.showCreated or meta.timestampSettings.showUpdated %}
 <script src=" https://fastly.jsdelivr.net/npm/luxon@3.2.1/build/global/luxon.min.js "></script>
 <script defer>
   TIMESTAMP_FORMAT = "{{meta.timestampSettings.timestampFormat}}";
@@ -15,3 +19,4 @@
     el.innerHTML = parsed_date.toFormat(TIMESTAMP_FORMAT);
   })
 </script>
+{%- endif %}

@@ -25,6 +25,22 @@ function userMarkdownSetup(md) {
       if (t.type === "heading_open") t.attrJoin("class", `lex-h${level}`);
     }
   });
+
+  // Blood drop cap (author's decision, 2026-11-30): only on the first paragraph
+  // after the H1 when it opens with running text. An italic epigraph ("As
+  // Palavras Vivas.") or a paragraph that opens with a link stays without it,
+  // which CSS alone could not tell apart. (audit, round 2)
+  md.core.ruler.push("lex_dropcap", (state) => {
+    const tokens = state.tokens;
+    const h1 = tokens.findIndex((t) => t.type === "heading_close" && t.tag === "h1");
+    if (h1 < 0) return;
+    const open = tokens[h1 + 1];
+    const inline = tokens[h1 + 2];
+    if (!open || open.type !== "paragraph_open" || !inline || inline.type !== "inline") return;
+    const first = (inline.children || [])[0];
+    if (!first || first.type !== "text" || !/^\s*[“"'‘«(]?\p{L}/u.test(first.content)) return;
+    open.attrJoin("class", "lex-dropcap");
+  });
 }
 function userEleventySetup(eleventyConfig) {
   // Notes are exported without a `title` in the frontmatter, so the template
@@ -54,8 +70,25 @@ function userEleventySetup(eleventyConfig) {
   eleventyConfig.addFilter("lexSpellBody", (html) =>
     (html || "")
       .replace(/<h1[^>]*>[\s\S]*?<\/h1>/, "")
+      .replace(/ class="lex-dropcap"/, "")
       .replace(/<(\/?)h[2-4]\b[^>]*>/g, (m, close) => `<${close}h4>`)
   );
+
+  // On phones the collapsible "On this page" came before the title, so a
+  // reader met the navigation before knowing where they were. It is rendered
+  // in beforeContent, ahead of the note's H1; move it to right after the H1.
+  // (audit, round 2, 2026-11-30)
+  eleventyConfig.addTransform("lex-toc-after-title", function (content) {
+    const out = (this.page && this.page.outputPath) || "";
+    if (!out.endsWith(".html")) return content;
+    const toc = content.match(/<details class="lex-toc-mobile">[\s\S]*?<\/details>/);
+    if (!toc) return content;
+    const rest = content.replace(toc[0], "");
+    const h1 = rest.search(/<\/h1>/);
+    if (h1 < 0) return content;
+    const at = h1 + "</h1>".length;
+    return rest.slice(0, at) + toc[0] + rest.slice(at);
+  });
 
   // Links to a spell point to its block in the school page.
   eleventyConfig.addTransform("lex-spell-links", function (content) {

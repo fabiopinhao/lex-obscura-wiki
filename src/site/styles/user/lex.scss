@@ -997,12 +997,14 @@ body.theme-light {
 }
 
 /* ---------- assinatura: capitular de sangue (decisão do autor, 2026-11-30) ----------
-   A primeira letra do primeiro parágrafo de cada verbete e índice, em Cinzel
-   no vermelho-sangue do tema. Fica fora da Home e da 404. Em navegador com
-   initial-letter a letra ocupa duas linhas; nos outros, cai em float. */
+   A primeira letra do primeiro parágrafo de verbetes e índices, em Cinzel no
+   vermelho-sangue do tema. Quem marca o parágrafo é o build (.lex-dropcap, em
+   userSetup.js): só quando ele abre com texto corrido, nunca com epígrafe em
+   itálico ou link. Em navegador com initial-letter a letra ocupa duas linhas;
+   nos outros, cai em float. */
 body.theme-dark,
 body.theme-light {
-    .content:not(.lex-404):not(:has(.lex-home-marker)) h1 + p::first-letter {
+    .content .lex-dropcap::first-letter {
         font-family: var(--lex-font-display);
         font-weight: 600;
         color: var(--lex-blood-bright);
@@ -1012,7 +1014,7 @@ body.theme-light {
     }
 
     @supports not ((initial-letter: 2) or (-webkit-initial-letter: 2)) {
-        .content:not(.lex-404):not(:has(.lex-home-marker)) h1 + p {
+        .content .lex-dropcap {
             display: flow-root;
 
             &::first-letter {
@@ -1021,6 +1023,43 @@ body.theme-light {
                 line-height: 0.86;
                 margin: 0.07em 0.12em 0 0;
             }
+        }
+    }
+}
+
+/* ---------- títulos e alvos de toque (auditoria, rodada 2, 2026-11-30) ---------- */
+body.theme-dark,
+body.theme-light {
+    /* Título longo divide as linhas por igual e não quebra o nome no hífen
+       (“Desaparecimento de / Draven-Thol”, e não “Draven- / Thol”). */
+    .content h1 {
+        text-wrap: balance;
+        hyphens: manual;
+    }
+
+    @media (max-width: 800px) {
+        /* Alvos de toque de 44 px no celular: busca e trilha. */
+        .navbar .search-button {
+            min-width: 44px;
+            min-height: 44px;
+            box-sizing: border-box;
+        }
+
+        .lex-crumbs a {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+        }
+    }
+
+    .no-results .lex-search-hint {
+        margin-top: 0.8em;
+        font-size: 0.95rem;
+        color: var(--lex-muted);
+        line-height: 1.7;
+
+        a {
+            color: var(--lex-gold);
         }
     }
 }
