@@ -7,11 +7,28 @@
     // Preview content cache
     const previewCache = new Map();
 
+    // Focus goes back to whatever opened the search when it closes, so a
+    // keyboard user does not land at the top of the page. (audit, 2026-11-30)
+    let searchOpener = null;
+
+    window.closeSearch = function () {
+        const searchContainer = document.getElementById('globalsearch');
+        if (!searchContainer.classList.contains('active')) return;
+        searchContainer.classList.remove('active');
+        if (searchOpener && document.contains(searchOpener)) {
+            searchOpener.focus();
+        } else if (searchContainer.contains(document.activeElement)) {
+            document.activeElement.blur();
+        }
+        searchOpener = null;
+    }
+
     window.toggleSearch = function () {
         const searchContainer = document.getElementById('globalsearch');
         if (searchContainer.classList.contains('active')) {
-            searchContainer.classList.remove('active');
+            window.closeSearch();
         } else {
+            searchOpener = document.activeElement !== document.body ? document.activeElement : null;
             searchContainer.classList.add('active');
             document.getElementById('term').focus();
         }
@@ -296,7 +313,7 @@
                 toggleSearch();
             }
             if (e.key === 'Escape') {
-                document.getElementById('globalsearch').classList.remove('active');
+                window.closeSearch();
             }
 
             // Navigate search results with arrow keys

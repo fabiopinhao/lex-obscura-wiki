@@ -12,6 +12,16 @@ body.theme-light {
     --lex-gold: #c9a45c;
     --lex-gold-bright: #e6c98a;
     --lex-blood: #9c3030;
+    /* Sangue legível: 3,26:1 sobre --lex-bg, o mínimo de texto grande é 3:1. */
+    --lex-blood-bright: #b03a36;
+    --lex-text-strong: #efe9dc;
+    --lex-text-em: #e4dccb;
+    --lex-text-quote: #cfc8ba;
+    --lex-faint: #6f695f;
+    --lex-gold-line: rgba(201, 164, 92, 0.32);
+    --lex-gold-selection: rgba(201, 164, 92, 0.3);
+    --lex-bar-bg: rgba(13, 12, 15, 0.92);
+    --lex-row-alt: rgba(255, 255, 255, 0.018);
 
     --lex-font-display: "Cinzel", "Trajan Pro", Georgia, serif;
     --lex-font-text: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
@@ -23,7 +33,7 @@ body.theme-light {
     --background-modifier-border: var(--lex-border);
     --text-normal: var(--lex-text);
     --text-muted: var(--lex-muted);
-    --text-faint: #6f695f;
+    --text-faint: var(--lex-faint);
     --text-accent: var(--lex-gold);
     --text-accent-hover: var(--lex-gold-bright);
     --link-color: var(--lex-gold);
@@ -104,7 +114,7 @@ body.theme-light {
         a.internal-link {
             color: var(--lex-gold);
             text-decoration: none;
-            border-bottom: 1px solid rgba(201, 164, 92, 0.32);
+            border-bottom: 1px solid var(--lex-gold-line);
             transition: color 0.15s, border-color 0.15s;
 
             &:hover {
@@ -119,12 +129,12 @@ body.theme-light {
         }
 
         strong {
-            color: #efe9dc;
+            color: var(--lex-text-strong);
             font-weight: 600;
         }
 
         em {
-            color: #e4dccb;
+            color: var(--lex-text-em);
         }
 
         hr {
@@ -153,7 +163,7 @@ body.theme-light {
             background: var(--lex-surface);
             margin: 1.4em 0;
             padding: 0.7em 1.1em;
-            color: #cfc8ba;
+            color: var(--lex-text-quote);
         }
 
         table {
@@ -178,17 +188,17 @@ body.theme-light {
         }
 
         tbody tr:nth-child(even) td {
-            background: rgba(255, 255, 255, 0.018);
+            background: var(--lex-row-alt);
         }
     }
 
     ::selection {
-        background: rgba(201, 164, 92, 0.3);
+        background: var(--lex-gold-selection);
     }
 
     /* ---------- barra superior ---------- */
     .navbar {
-        background: rgba(13, 12, 15, 0.92);
+        background: var(--lex-bar-bg);
         backdrop-filter: blur(6px);
         border-bottom: 1px solid var(--lex-border);
 
@@ -298,7 +308,7 @@ body.theme-light {
     .lex-lang {
         float: right;
         font-family: var(--lex-font-display);
-        font-size: 0.78rem;
+        font-size: 0.8rem;
         letter-spacing: 0.14em;
         display: flex;
         gap: 0.6em;
@@ -335,7 +345,7 @@ body.theme-light {
     /* ---------- trilha e rodapé de navegação ---------- */
     .lex-crumbs {
         font-family: var(--lex-font-display);
-        font-size: 0.78rem;
+        font-size: 0.8rem;
         letter-spacing: 0.14em;
         text-transform: uppercase;
         color: var(--lex-muted);
@@ -435,6 +445,7 @@ body.theme-light {
             gap: 0.85em;
 
             li {
+                position: relative;
                 margin: 0;
                 padding: 0.95em 1.1em 1em;
                 background: var(--lex-surface);
@@ -459,6 +470,15 @@ body.theme-light {
                     letter-spacing: 0.08em;
                     border-bottom: 0;
                     color: var(--lex-gold-bright);
+
+                    /* O cartão inteiro acende ao passar o mouse; o link
+                       cobre o cartão inteiro, para o clique valer onde o
+                       destaque aparece. (auditoria de 2026-11-30) */
+                    &::after {
+                        content: "";
+                        position: absolute;
+                        inset: 0;
+                    }
                 }
             }
 
@@ -557,6 +577,27 @@ body.theme-light {
         h1 {
             border-bottom: 0;
         }
+
+        /* Busca na 404: quem caiu num endereço errado procura dali mesmo. */
+        .lex-404-search button {
+            margin-top: 1.6em;
+            min-height: 44px;
+            padding: 0.4em 1.2em;
+            font-family: var(--lex-font-display);
+            font-size: 0.85rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--lex-gold);
+            background: var(--lex-surface);
+            border: 1px solid var(--lex-border);
+            border-radius: 2px;
+            cursor: pointer;
+
+            &:hover {
+                color: var(--lex-gold-bright);
+                border-color: var(--lex-gold);
+            }
+        }
     }
 
     @media (max-width: 800px) {
@@ -630,7 +671,7 @@ body.theme-light {
 
     .lex-spell-scale {
         font-family: var(--lex-font-display);
-        font-size: 0.68rem;
+        font-size: 0.8rem;
         font-weight: 500;
         letter-spacing: 0.14em;
         text-transform: uppercase;
@@ -710,7 +751,7 @@ body.theme-light {
             gap: 0.5em;
             min-height: 32px;
             font-family: var(--lex-font-display);
-            font-size: 0.76rem;
+            font-size: 0.8rem;
             letter-spacing: 0.12em;
             text-transform: uppercase;
             color: var(--lex-gold);
@@ -732,7 +773,7 @@ body.theme-light {
 
     .lex-backlink-group-title {
         font-family: var(--lex-font-display);
-        font-size: 0.72rem;
+        font-size: 0.8rem;
         letter-spacing: 0.12em;
         text-transform: uppercase;
         color: var(--lex-text);
@@ -952,5 +993,34 @@ body.theme-light {
         max-width: 68ch;
         margin-left: auto;
         margin-right: auto;
+    }
+}
+
+/* ---------- assinatura: capitular de sangue (decisão do autor, 2026-11-30) ----------
+   A primeira letra do primeiro parágrafo de cada verbete e índice, em Cinzel
+   no vermelho-sangue do tema. Fica fora da Home e da 404. Em navegador com
+   initial-letter a letra ocupa duas linhas; nos outros, cai em float. */
+body.theme-dark,
+body.theme-light {
+    .content:not(.lex-404):not(:has(.lex-home-marker)) h1 + p::first-letter {
+        font-family: var(--lex-font-display);
+        font-weight: 600;
+        color: var(--lex-blood-bright);
+        -webkit-initial-letter: 2;
+        initial-letter: 2;
+        margin-right: 0.14em;
+    }
+
+    @supports not ((initial-letter: 2) or (-webkit-initial-letter: 2)) {
+        .content:not(.lex-404):not(:has(.lex-home-marker)) h1 + p {
+            display: flow-root;
+
+            &::first-letter {
+                float: left;
+                font-size: 3.2em;
+                line-height: 0.86;
+                margin: 0.07em 0.12em 0 0;
+            }
+        }
     }
 }

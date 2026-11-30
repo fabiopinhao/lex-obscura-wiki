@@ -26,6 +26,11 @@
             <p>Este registro não consta do arquivo público.</p>
             <p lang="en">This record is not part of the public archive.</p>
             <a href="/">Home (English)</a> · <a href="/pt/" lang="pt-BR">Início (português)</a>
+            <p class="lex-404-search">
+                <button type="button" aria-haspopup="dialog" aria-controls="globalsearch" onclick="toggleSearch()">Buscar no arquivo · <span lang="en">Search the archive</span></button>
+            </p>
         </div>
+        {%include "components/searchContainer.njk"%}
+        {%include "components/lucideIcons.njk"%}
     </body>
 </html>
