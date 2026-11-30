@@ -1,5 +1,5 @@
 {%- set uiS = (userComputed and userComputed.uiStrings) or meta.uiStrings -%}
-<div class="search-button align-icon" onclick="toggleSearch()">
+<div class="search-button align-icon" role="button" tabindex="0" aria-label="{{ uiS.searchButtonText }}" aria-haspopup="dialog" aria-controls="globalsearch" onclick="toggleSearch()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleSearch();}">
     <span class="search-icon">
         <i data-lucide="search"></i>
     </span>

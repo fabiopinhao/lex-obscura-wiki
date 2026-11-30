@@ -3,6 +3,28 @@ const { noteTitle, spellIndex, enSpellByUrl, backlinksOf } = require("./userUtil
 function userMarkdownSetup(md) {
   // The md parameter stands for the markdown-it instance used throughout the site generator.
   // Feel free to add any plugin you want here instead of /.eleventy.js
+
+  // Articles put their sections in ### right under the # title, with no ##, so
+  // screen readers and outlines saw H1 -> H3. When a note has an H1 and no H2,
+  // every heading below the title moves up so the first level under it is H2.
+  // The original level stays as a class (lex-h3, lex-h4) and lex.scss keeps the
+  // look it had. The sources in 09_WIKI are untouched. (audit, 2026-11-30)
+  md.core.ruler.push("lex_promote_headings", (state) => {
+    const opens = state.tokens.filter((t) => t.type === "heading_open");
+    const levels = opens.map((t) => Number(t.tag.slice(1)));
+    if (!levels.includes(1) || levels.includes(2)) return;
+    const below = levels.filter((l) => l > 1);
+    if (!below.length) return;
+    const shift = Math.min(...below) - 2;
+    if (shift <= 0) return;
+    for (const t of state.tokens) {
+      if (t.type !== "heading_open" && t.type !== "heading_close") continue;
+      const level = Number(t.tag.slice(1));
+      if (level === 1) continue;
+      t.tag = `h${level - shift}`;
+      if (t.type === "heading_open") t.attrJoin("class", `lex-h${level}`);
+    }
+  });
 }
 function userEleventySetup(eleventyConfig) {
   // Notes are exported without a `title` in the frontmatter, so the template

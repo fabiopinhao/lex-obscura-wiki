@@ -81,7 +81,10 @@ body.theme-light {
             margin: 2.1em 0 0.7em;
         }
 
-        h3 {
+        /* .lex-h3/.lex-h4: títulos de verbete escritos em ### e ####, que o
+           build sobe um nível (userSetup.js) e que mantêm a aparência original. */
+        h3,
+        .lex-h3 {
             font-size: 1.14rem;
             color: var(--lex-text);
             margin: 1.9em 0 0.55em;
@@ -89,7 +92,8 @@ body.theme-light {
             letter-spacing: 0.09em;
         }
 
-        h4 {
+        h4,
+        .lex-h4 {
             font-size: 1rem;
             color: var(--lex-muted);
             text-transform: uppercase;
@@ -188,13 +192,25 @@ body.theme-light {
         backdrop-filter: blur(6px);
         border-bottom: 1px solid var(--lex-border);
 
-        h1 {
+        /* O nome do site é um span, não um h1: cada página tem um só h1, o do verbete. */
+        h1,
+        .lex-site-name {
             font-family: var(--lex-font-display);
             font-weight: 600;
             font-size: 1.25rem;
             letter-spacing: 0.22em;
             text-transform: uppercase;
             color: var(--lex-gold-bright);
+        }
+
+        .lex-site-name {
+            display: block;
+            margin: 15px;
+            line-height: 1;
+
+            @media (max-width: 800px) {
+                font-size: var(--dg-navbar-title-size-mobile);
+            }
         }
     }
 
@@ -457,7 +473,9 @@ body.theme-light {
        está desligada. Aqui o texto fica numa coluna de leitura centrada e o
        índice lateral vai à direita quando há espaço. */
     &.no-filetree {
-        --lex-col: 780px;
+        /* 700 px de coluna dão ~72 caracteres por linha no corpo do verbete
+           (eram 780 px e 82 a 85). (auditoria de 2026-11-30) */
+        --lex-col: 700px;
         --lex-side: 280px;
         --lex-gap: 56px;
         --lex-left: calc((100vw - var(--lex-col) - var(--lex-gap) - var(--lex-side)) / 2);
@@ -556,9 +574,17 @@ body.theme-light {
             margin-top: 0.2em;
         }
 
+        /* O body herda 32 px de recuo (--file-margins do tema Obsidian), que
+           somados ao da coluna deixavam ~33 caracteres por linha no celular.
+           O recuo passa a ser só o da coluna. (auditoria de 2026-11-30) */
+        &.no-filetree {
+            padding-left: 0;
+            padding-right: 0;
+        }
+
         &.no-filetree .content {
-            padding-left: 4px;
-            padding-right: 4px;
+            padding-left: 20px;
+            padding-right: 20px;
             padding-top: 28px;
         }
 
@@ -906,6 +932,24 @@ body.theme-light {
 
     &:has(.lex-home-marker) .lex-footer {
         max-width: 900px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+/* ---------- foco visível e medida da Home (auditoria de 2026-11-30) ---------- */
+body.theme-dark,
+body.theme-light {
+    /* O tema base zera o contorno de foco; quem navega por teclado precisa vê-lo. */
+    :is(a, button, summary, input, select, textarea, [tabindex]):focus-visible {
+        outline: 2px solid var(--lex-gold-bright);
+        outline-offset: 2px;
+    }
+
+    /* Na Home a coluna é de 900 px por causa dos cartões; o texto corrido
+       fica na medida de leitura, centrado nela. */
+    .content:has(.lex-home-marker) p {
+        max-width: 68ch;
         margin-left: auto;
         margin-right: auto;
     }

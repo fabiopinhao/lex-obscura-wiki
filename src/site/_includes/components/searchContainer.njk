@@ -1,8 +1,8 @@
 {%- set uiS = (userComputed and userComputed.uiStrings) or meta.uiStrings -%}
 <div class="search-container" id="globalsearch" onclick="toggleSearch()">
-    <div class="search-box" onclick="event.stopPropagation()">
+    <div class="search-box" role="dialog" aria-modal="true" aria-label="{{ uiS.searchButtonText }}" onclick="event.stopPropagation()">
         <div class="search-header">
-            <input type="search" id="term" placeholder="{{ uiS.searchPlaceholder }}">
+            <input type="search" id="term" aria-label="{{ uiS.searchButtonText }}" placeholder="{{ uiS.searchPlaceholder }}">
         </div>
 
         <div class="search-layout no-preview" id="search-layout">
