@@ -4,7 +4,7 @@
 
 # Voxmere
 
-Voxmere é o pontífice do [[_wiki/locais/templo_de_velmorain\|Templo de Velmorain]], a casa do [[_wiki/organizacoes/culto_sombrio\|Culto Sombrio]] em [[_wiki/locais/morvgrad\|Morvgrad]] dedicada a [[_wiki/panteao/velmorain\|Velmorain]]. É velho e segue vivo.
+Voxmere é um [[_wiki/racas/shadar\|shadar]], pontífice do [[_wiki/locais/templo_de_velmorain\|Templo de Velmorain]], a casa do [[_wiki/organizacoes/culto_sombrio\|Culto Sombrio]] em [[_wiki/locais/morvgrad\|Morvgrad]] dedicada a [[_wiki/panteao/velmorain\|Velmorain]]. É velho e segue vivo.
 
 ### Relações
 

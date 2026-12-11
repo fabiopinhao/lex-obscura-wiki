@@ -23,3 +23,7 @@ Muito antes, [[_wiki/personagens/varna\|Varna]], ao migrar do [[_wiki/locais/pic
 ### Crise Recente
 
 As forjas estão paralisadas há duas luas, sem explicação pública, e o abastecimento militar ficou comprometido. Ainda assim, novas legiões shadars continuam a surgir apesar das forjas paradas, com armas de origem desconhecida. Gorvam trata a resolução da crise como prioridade absoluta.
+
+### Justiciar local
+
+O justiciar que responde por Thandruk Varn é [[_wiki/personagens/draven-thol\|Draven-Thol]], hoje [[_wiki/eventos/desaparecimento_de_draven-thol\|desaparecido]].

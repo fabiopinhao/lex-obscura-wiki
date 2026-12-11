@@ -8,7 +8,7 @@ O Coração Oco é a faixa de níveis intermediários e terminais de [[_wiki/loc
 
 ### Acústica
 
-A acústica natural da rocha distorce o som de maneira perturbadora, e a distorção já se ouve no piso dos intendentes, nos níveis superiores de Ghol’Drokh, adensando-se conforme se desce. Palavras e passos não retornam como foram emitidos: voltam atrasados e tortos, como se a pedra os mastigasse antes de devolvê-los. Diz-se ali que um sussurro ganha presas e volta para morder.
+A acústica natural da rocha distorce o som de maneira perturbadora, e a distorção já se ouve no piso dos intendentes, nos níveis superiores de Ghol’Drokh, adensando-se conforme se desce. Palavras e passos não retornam como foram emitidos: voltam atrasados e tortos, como se a pedra os mastigasse antes de devolvê-los.
 
 ### Celas Gêmeas
 

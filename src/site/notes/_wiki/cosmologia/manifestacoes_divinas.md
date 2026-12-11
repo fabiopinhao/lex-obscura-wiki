@@ -8,7 +8,7 @@ Manifestação é qualquer modo pelo qual um deus toca o [[_wiki/locais/thamakar
 
 ### Gradiente por Proximidade
 
-O quanto uma manifestação pode ser corpórea depende da proximidade da categoria divina ao plano material. Para os [[_wiki/cosmologia/titas\|titãs]], cujo território tem véu fino, o avatar é presença condensada: uma fração real do deus atravessa, e por isso não responde a barganha nem a ameaça. Para [[_wiki/cosmologia/anjos\|anjos]], [[_wiki/cosmologia/diabos\|diabos]] e [[_wiki/cosmologia/demonios\|demônios]], mais distantes, o teto prático é a projeção ancorada, que exige um ponto de apoio no material, um marcado, um condenado ou uma relíquia consagrada. Os [[_wiki/cosmologia/siderais\|siderais]], sem plano e sem corpo, não se manifestam corporeamente: operam pela consciência, em sonho, febre ou padrão percebido.
+O quanto uma manifestação pode ser corpórea depende da proximidade da categoria divina ao plano material. Para os [[_wiki/cosmologia/titas\|titãs]], cujo território tem véu fino, o avatar é presença condensada: uma fração real do deus atravessa. Para [[_wiki/cosmologia/anjos\|anjos]], [[_wiki/cosmologia/diabos\|diabos]] e [[_wiki/cosmologia/demonios\|demônios]], mais distantes, o teto prático é a projeção ancorada, que exige um ponto de apoio no material, um marcado, um condenado ou uma relíquia consagrada. Os [[_wiki/cosmologia/siderais\|siderais]], sem plano e sem corpo, não se manifestam corporeamente: operam pela consciência, em sonho, febre ou padrão percebido.
 
 ### Os Modos
 

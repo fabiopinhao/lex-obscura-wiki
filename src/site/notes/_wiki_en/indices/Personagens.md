@@ -18,8 +18,8 @@ No one in this Empire is innocent. Some simply have not yet been judged.
 ## Main Characters
 
 - [[_wiki_en/personagens/grothar\|Grothar]]: orc, veteran captain of Milor’s guard
-- [[_wiki_en/personagens/grub\|Grub]]: veteran orc, two twin axes
-- [[_wiki_en/personagens/mur\|Mur]]: veteran orc, large club
+- [[_wiki_en/personagens/grub\|Grub]]: young orc, two twin axes
+- [[_wiki_en/personagens/mur\|Mur]]: young orc, large club
 - [[_wiki_en/personagens/syndrith_morghast\|Syndrith Morghast]]: Drul ophideia, field agent
 - [[_wiki_en/personagens/fandegarron\|Fandegarrón]]: gnoll, veteran of the Arena of Drakmur, bodyguard
 - [[_wiki_en/personagens/tibaut\|Tibaut]]: worg informant, extensive network of contacts in Morvgrad
@@ -29,7 +29,7 @@ No one in this Empire is innocent. Some simply have not yet been judged.
 ## Shadow Council and Court of Morvgrad
 
 - [[_wiki_en/personagens/dessian_broel\|Dessian Broel]]: Councilor, the Administrator of Resources
-- [[_wiki_en/personagens/jaakurs\|Jaakurs]]: Councilor, Ceremonial sorcerer of the Temple of Azkaroth
+- [[_wiki_en/personagens/jaakurs\|Jaakurs]]: Councilor, ceremonial sorcerer of the Temple of Azkaroth
 - [[_wiki_en/personagens/ulrik_morzenn\|Ulrik Morzenn]]: Councilor, the Arcane Dean
 - [[_wiki_en/personagens/gorvam_threnk\|Gorvam Threnk]]: Councilor, the Master of the Forges
 - [[_wiki_en/personagens/suriev_molkhiir\|Suriev Molkhiir]]: Councilor, the Servant of Truth
@@ -38,10 +38,10 @@ No one in this Empire is innocent. Some simply have not yet been judged.
 - [[_wiki_en/personagens/kazem_vorgrath\|Kazem Vorgrath]]: Councilor, the Fire Command
 - [[_wiki_en/personagens/harlen_vriss\|Harlen Vriss]]: Councilor, the Council’s voice on economic matters
 - [[_wiki_en/personagens/eliakim\|Eliakim]]: Councilor, Architect of Shadow Diplomacy
-- [[_wiki_en/personagens/vyrensen\|Malachar Vyrensen]]: Councilor, Collector of Debts
+- [[_wiki_en/personagens/vyrensen\|Malachar Vyrensen]]: Councilor, the Collector of Debts
 - [[_wiki_en/personagens/nyssira_avaroth\|Nyssira Avaroth]]: Nidzina’s mother, imperial nobility
 - [[_wiki_en/personagens/zanzer\|Zanzer]]: former Councilor, the Purple Poison, fallen from favor
-- [[_wiki_en/personagens/orvhal\|Orvhal]]: provincial lord of Elenir, remote participant in the Council
+- [[_wiki_en/personagens/orvhal\|Orvhal]]: Shadar provincial lord of Elenir, remote participant in the Council
 - [[_wiki_en/personagens/quaz_har\|Quaz’har]]: female imp messenger of the Court of Morvgrad
 
 ## Justiciars, Generals, and Military Personnel
@@ -114,7 +114,7 @@ No one in this Empire is innocent. Some simply have not yet been judged.
 - [[_wiki_en/personagens/lorvaq_val_kir\|Lorvaq Val’Kir]]: Frenim, mystic of Neranthis
 - [[_wiki_en/personagens/xarn\|Xarn]]: elder Shadar, spiritual leader of the Shadow Cult, creator of Lex Obscura
 - [[_wiki_en/personagens/elzakar\|Elzakar]]: preceptor of the Tower of Khargoth, Master Arcanist of the Third Circle
-- [[_wiki_en/personagens/voxmere\|Voxmere]]: pontiff of the Temple of Velmorain
+- [[_wiki_en/personagens/voxmere\|Voxmere]]: Shadar pontiff of the Temple of Velmorain
 
 ## Court of Mor’Severith
 

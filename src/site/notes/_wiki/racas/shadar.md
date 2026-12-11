@@ -36,7 +36,7 @@ A economia imperial é extrativista: os tributos fluem das províncias para Morv
 
 A arquitetura shadar é de pedra: basalto, granito, obsidiana. A madeira não pertence ao Império atual, e onde aparece numa construção é marca de outro tempo ou de outro povo. Em [[_wiki/locais/mor_severith\|Mor’Severith]], Arothistar a usa de propósito em alguns quartos-prisão e na biblioteca, à imagem dos aposentos do antigo império humano. A restrição alcança a construção; mobília e objetos de madeira, como a mesa do Conselho Sombrio ou as placas de ébano das calçadas de Ezrath, ficam fora dela.
 
-Fora de suas fileiras, os shadars fardados carregam o exônimo depreciativo “pretinho”, corrente entre as castas inferiores e entre outras raças; as glosas de origem divergem, umas remetendo à cor negra dos uniformes regimentais, outras à palidez de quem veste negro. Pronunciá-lo ao alcance de um shadar é temerário, embora forasteiros que ignoram as sutilezas culturais o empreguem sem perceber o risco.
+Fora de suas fileiras, os shadars fardados carregam o exônimo depreciativo “pretinho”, corrente entre as castas inferiores e entre outras raças; as glosas de origem divergem, umas remetendo à cor negra dos uniformes regimentais, outras à palidez de quem veste negro. Pronunciá-lo ao alcance de um shadar é temerário: o shadar que o ouve raramente deixa o falante vivo para repeti-lo. Ainda assim, forasteiros que ignoram as sutilezas culturais o empregam sem perceber o risco.
 
 ### Relação com o Império
 

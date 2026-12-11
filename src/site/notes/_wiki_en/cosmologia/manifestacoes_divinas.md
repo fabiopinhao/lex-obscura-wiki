@@ -8,7 +8,7 @@ A manifestation is any way in which a god touches the [[_wiki_en/locais/thamakar
 
 ### Gradient by Proximity
 
-How corporeal a manifestation can be depends on the proximity of the divine category to the material plane. For the [[_wiki_en/cosmologia/titas\|titans]], whose territory has a thin veil, the avatar is a condensed presence: a real fraction of the god crosses over, and therefore responds neither to bargaining nor to threats. For [[_wiki_en/cosmologia/anjos\|angels]], [[_wiki_en/cosmologia/diabos\|devils]], and [[_wiki_en/cosmologia/demonios\|demons]], who are more distant, the practical limit is an anchored projection, which requires a foothold in the material world, a marked one, a condemned one, or a consecrated relic. The [[_wiki_en/cosmologia/siderais\|sidereals]], without a plane or a body, do not manifest corporeally: they operate through consciousness, in dreams, fever, or perceived patterns.
+How corporeal a manifestation can be depends on the proximity of the divine category to the material plane. For the [[_wiki_en/cosmologia/titas\|titans]], whose territory has a thin veil, the avatar is a condensed presence: a real fraction of the god crosses over. For [[_wiki_en/cosmologia/anjos\|angels]], [[_wiki_en/cosmologia/diabos\|devils]], and [[_wiki_en/cosmologia/demonios\|demons]], who are more distant, the practical limit is an anchored projection, which requires a foothold in the material world, a marked one, a condemned one, or a consecrated relic. The [[_wiki_en/cosmologia/siderais\|sidereals]], without a plane or a body, do not manifest corporeally: they operate through consciousness, in dreams, fever, or perceived patterns.
 
 ### The Modes
 

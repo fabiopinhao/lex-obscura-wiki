@@ -17,3 +17,7 @@ Thal’Serin abriga a resistência élfica liderada por [[_wiki/personagens/koli
 ### Proteção Antiga
 
 A floresta está sob um pacto antigo: [[_wiki/panteao/vozrador\|Vozrador]] prometeu aos [[_wiki/cosmologia/titas\|titãs]], Morlgrund e [[_wiki/panteao/titania\|Titânia]], que o [[_wiki/organizacoes/imperio_sombrio\|Império]] [[_wiki/racas/shadar\|shadar]] não queimaria Thal’Serin. Foi também em Thal’Serin que o [[_wiki/organizacoes/justiciares\|Justiciar]] [[_wiki/personagens/milorsevogh_velshard\|Milor]] fez seu juramento a Morlgrund.
+
+### Política Imperial
+
+Na política do Império, a floresta vive de uma omissão. Desde antes do Império, os [[_wiki/organizacoes/templarios\|templários]] a negligenciam, sem que nada conste na [[_wiki/conceitos/lex_obscura_decreto\|Lex]] especificamente sobre sylvanos, [[_wiki/racas/gerut\|geruts]] e bosques. Ao subir a [[_wiki/locais/mor_severith\|Mor’Severith]], [[_wiki/personagens/arothistar\|Arothistar]] acatou muitas das decisões que os templos haviam tomado antes dele, e com isso nenhum general move tropas para dentro de certos bolsões de [[_wiki/locais/reinkard\|Reinkard]]. Aos pés do planalto, o arranjo soa como um entendimento entre Morvgrad e a vizinha: a floresta morre aos poucos enquanto não resiste.

@@ -4,7 +4,7 @@
 
 # Ulrik Morzenn
 
-Ulrik Morzenn, the Arcane Dean, is a [[_wiki_en/racas/shadar\|Shadar]] councilor of the [[_wiki_en/organizacoes/conselho_sombrio\|Shadow Council]], in [[_wiki_en/locais/morvgrad\|Morvgrad]]. He wears blue and crimson robes and displays ten rings of ten colors, one on each phalanx.
+Ulrik Morzenn, the Arcane Dean, is a [[_wiki_en/racas/shadar\|Shadar]] councilor of the [[_wiki_en/organizacoes/conselho_sombrio\|Shadow Council]], in [[_wiki_en/locais/morvgrad\|Morvgrad]]. He wears blue and crimson robes and displays ten rings of ten colors.
 
 He is among the Council’s long-standing members, predating the wave of councilors appointed directly by the monarch. Pragmatic by temperament, he professes allegiance to no faction and cultivates an image of neutrality.
 

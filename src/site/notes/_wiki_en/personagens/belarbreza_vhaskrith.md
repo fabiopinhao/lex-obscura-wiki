@@ -22,6 +22,8 @@ Belarbreza appoints [[_wiki_en/personagens/syndrith_morghast\|Syndrith]] and [[_
 
 Among those who deal underground, she has a reputation for accepting only barter, favor for favor, and credit with her is worth more than currency, rots more slowly, and cuts deeper.
 
+It was she who summoned to [[_wiki_en/locais/ghilanna\|Ghilanna]] the Head Executioner of [[_wiki_en/locais/ghol_drokh\|Ghol’Drokh]], [[_wiki_en/personagens/milorsevogh_velshard\|Milorsevogh Velshard]], after he thwarted the plan by [[_wiki_en/racas/orc\|orc]] overseers to massacre the dungeon’s Drul prisoners, and she wanted to hear from him the side that had not reached the matriarchs. The two came to an understanding. [[_wiki_en/personagens/arothistar\|Arothistar]] ultimately reinstated the Return Clause of the [[_wiki_en/organizacoes/alianca_subterranea\|Underground Alliance]], and in exchange, the matriarchs guaranteed that their own would pay as much for their crimes as in Ghol’Drokh, or more.
+
 Her authority is exercised through verdicts. In the duel between apprentices in which Nidzina kills Zarae, Belarbreza watches without interfering, examines the body, and ratifies it as legitimate combat: “Clean. Valid.” The act seals a hierarchy: the foreigner has proven herself true iron in the Chambers she governs, and that carries more weight than the loss of an apprentice.
 
 ### Relationships

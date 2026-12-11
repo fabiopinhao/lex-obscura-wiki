@@ -4,7 +4,7 @@
 
 # Voxmere
 
-Voxmere is the pontiff of the [[_wiki_en/locais/templo_de_velmorain\|Temple of Velmorain]], the house of the [[_wiki_en/organizacoes/culto_sombrio\|Shadow Cult]] in [[_wiki_en/locais/morvgrad\|Morvgrad]] dedicated to [[_wiki_en/panteao/velmorain\|Velmorain]]. He is old and remains alive.
+Voxmere is a [[_wiki_en/racas/shadar\|Shadar]], pontiff of the [[_wiki_en/locais/templo_de_velmorain\|Temple of Velmorain]], the house of the [[_wiki_en/organizacoes/culto_sombrio\|Shadow Cult]] in [[_wiki_en/locais/morvgrad\|Morvgrad]] dedicated to [[_wiki_en/panteao/velmorain\|Velmorain]]. He is old and remains alive.
 
 ### Relationships
 

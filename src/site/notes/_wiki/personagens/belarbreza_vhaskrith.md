@@ -22,6 +22,8 @@ Belarbreza designa [[_wiki/personagens/syndrith_morghast\|Syndrith]] e [[_wiki/p
 
 Entre os que negociam no subterrâneo, tem fama de só aceitar troca, favor por favor, e o crédito com ela vale mais do que moeda, apodrece mais devagar e corta mais fundo.
 
+Foi ela quem convocou a [[_wiki/locais/ghilanna\|Ghilanna]] o carrasco-mor de [[_wiki/locais/ghol_drokh\|Ghol’Drokh]], [[_wiki/personagens/milorsevogh_velshard\|Milorsevogh Velshard]], depois que ele conteve o plano de capatazes [[_wiki/racas/orc\|orcs]] para massacrar os prisioneiros druls da masmorra, e quis ouvir dele o lado que não chegara às matriarcas. Os dois se entenderam. [[_wiki/personagens/arothistar\|Arothistar]] acabou restituindo a Cláusula do Retorno da [[_wiki/organizacoes/alianca_subterranea\|Aliança Subterrânea]] e, em troca, as matriarcas garantiram que os seus pagariam pelos crimes tanto quanto em Ghol’Drokh, ou mais.
+
 Sua autoridade se exerce por veredito. No duelo entre aprendizes em que Nidzina mata Zarae, Belarbreza observa sem interferir, examina o corpo e o ratifica como combate legítimo: “Limpo. Válido.” O ato sela uma hierarquia: a estrangeira provou ferro verdadeiro nas Câmaras que ela governa, e isso pesa mais que a perda de uma aprendiz.
 
 ### Relações

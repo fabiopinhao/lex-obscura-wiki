@@ -16,7 +16,7 @@ Before the conquest, [[_wiki_en/locais/myrgarde\|Myrgarde]] tightened its grip o
 
 ### Dravhok and the Waves
 
-About fifty-seven years before the present, general Dravhok’s second great campaign swept through Myrgarde’s eastern belt and reached the coast. When the legions reached Valdris, the sea answered: waves of a size that no natural storm could explain surged over the city and the encamped legion, carrying away soldiers and equipment without warning and without apparent cause. Dravhok ordered the retreat.
+About fifty-seven years before the present, General Dravhok’s second great campaign swept through Myrgarde’s eastern belt and reached the coast. When the legions reached Valdris, the sea answered: waves of a size that no natural storm could explain surged over the city and the encamped legion, carrying away soldiers and equipment without warning and without apparent cause. Dravhok ordered the retreat.
 
 ### The Trauma of Valdris
 

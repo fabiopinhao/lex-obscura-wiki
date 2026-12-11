@@ -4,7 +4,7 @@
 
 # Orvhal
 
-Orvhal é o lorde provincial de [[_wiki/locais/elenir\|Elenir]], a antiga Fortaleza de Cristal, conquistada nas [[_wiki/conceitos/guerras_reinkardicas\|Guerras Reinkárdicas]] e explorada pelo [[_wiki/organizacoes/imperio_sombrio\|Império]] como fonte de [[_wiki/cosmologia/magi\|magi]]. Não tem cadeira à mesa do [[_wiki/organizacoes/conselho_sombrio\|Conselho Sombrio]]: está entre os participantes remotos, que falam ao salão conforme a necessidade da pauta.
+Orvhal é um [[_wiki/racas/shadar\|shadar]], lorde provincial de [[_wiki/locais/elenir\|Elenir]], a antiga Fortaleza de Cristal, conquistada nas [[_wiki/conceitos/guerras_reinkardicas\|Guerras Reinkárdicas]] e explorada pelo [[_wiki/organizacoes/imperio_sombrio\|Império]] como fonte de [[_wiki/cosmologia/magi\|magi]]. Não tem cadeira à mesa do [[_wiki/organizacoes/conselho_sombrio\|Conselho Sombrio]]: está entre os participantes remotos, que falam ao salão conforme a necessidade da pauta.
 
 ### No Conselho Sombrio
 

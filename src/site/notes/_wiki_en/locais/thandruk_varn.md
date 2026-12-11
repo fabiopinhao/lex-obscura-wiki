@@ -23,3 +23,7 @@ Long before, [[_wiki_en/personagens/varna\|Varna]], while migrating west from th
 ### Recent Crisis
 
 The forges have been idle for two moons, with no public explanation, and military supply has been compromised. Even so, new Shadar legions continue to appear despite the idle forges, with weapons of unknown origin. Gorvam treats resolving the crisis as an absolute priority.
+
+### Local Justiciar
+
+The justiciar responsible for Thandruk Varn is [[_wiki_en/personagens/draven-thol\|Draven-Thol]], now [[_wiki_en/eventos/desaparecimento_de_draven-thol\|missing]].

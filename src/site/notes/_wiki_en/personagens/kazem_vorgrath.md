@@ -8,7 +8,7 @@ Kazem Vorgrath, called the Fire Command, is a councilor on the [[_wiki_en/organi
 
 ### Career
 
-Vorgrath was promoted to councilor after [[_wiki_en/personagens/arothistar\|Arothistar]] banned red pyromantic invocations. The maneuver elevated his status and, at the same time, stripped him of his destructive capability in the field. Once a general who solved problems with fire, he moved into the Council’s bureaucracy.
+Vorgrath joined the Council on the recommendation of [[_wiki_en/personagens/arothistar\|Arothistar]] himself, and two versions of the reason are in circulation. In one, he received the seat shortly after an incident involving [[_wiki_en/racas/drul\|Drul]] prisoners in [[_wiki_en/locais/ghol_drokh\|Ghol’Drokh]]: the case reached him and General [[_wiki_en/personagens/vekraal\|Vekraal]] through the Head Executioner, [[_wiki_en/personagens/milorsevogh_velshard\|Velshard]], who had contained the massacre, but the story that circulated gave Vorgrath the credit. In the other, he was promoted after Arothistar banned red pyromantic invocations, a maneuver that elevated his status and, at the same time, stripped him of his destructive capability in the field. Once a general who solved problems with fire, he moved into the Council’s bureaucracy.
 
 ### Role on the Council
 

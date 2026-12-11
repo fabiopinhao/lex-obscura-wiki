@@ -4,11 +4,11 @@
 
 # Mur
 
-Mur is a veteran [[_wiki_en/racas/orc\|orc]] in [[_wiki_en/personagens/milorsevogh_velshard\|Milorsevogh Velshard]]’s guard, the muscle of a troop in which Mur breaks, [[_wiki_en/personagens/grub\|Grub]] cuts, and [[_wiki_en/personagens/grothar\|Grothar]] executes. He talks more than Grub, from whom he is inseparable, philosophizes clumsily, and carries a collection of stones that he rummages through, turns between his fingers, gathers wherever he finds them, and stacks when there is nothing to break.
+Mur is a young [[_wiki_en/racas/orc\|orc]] in [[_wiki_en/personagens/milorsevogh_velshard\|Milorsevogh Velshard]]’s guard, the muscle of a troop in which Mur breaks, [[_wiki_en/personagens/grub\|Grub]] cuts, and [[_wiki_en/personagens/grothar\|Grothar]] executes. He talks more than Grub, from whom he is inseparable, philosophizes clumsily, and carries a collection of stones that he rummages through, turns between his fingers, gathers wherever he finds them, and stacks when there is nothing to break.
 
 ### Appearance
 
-He has a broad torso, covered in scars that tell of old campaigns. He wields a club weighing half a quintal, forged to break ramparts, and the weapon is almost his signature.
+He has a broad torso and a massive chest, with few scars. He wields a club weighing half a quintal, forged to break ramparts, and the weapon is almost his signature.
 
 ### Role
 

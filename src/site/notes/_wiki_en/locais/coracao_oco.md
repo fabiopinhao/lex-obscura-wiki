@@ -8,7 +8,7 @@ The Hollow Heart is the band of intermediate and terminal levels of [[_wiki_en/l
 
 ### Acoustics
 
-The natural acoustics of the rock distort sound in a disturbing way, and the distortion can already be heard on the stewards’ floor, in the upper levels of Ghol’Drokh, growing denser as one descends. Words and footsteps do not return as they were produced: they come back delayed and warped, as though the stone chewed them before returning them. It is said there that a whisper grows fangs and comes back to bite.
+The natural acoustics of the rock distort sound in a disturbing way, and the distortion can already be heard on the stewards’ floor, in the upper levels of Ghol’Drokh, growing denser as one descends. Words and footsteps do not return as they were produced: they come back delayed and warped, as though the stone chewed them before returning them.
 
 ### Twin Cells
 

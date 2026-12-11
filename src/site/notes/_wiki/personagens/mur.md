@@ -4,11 +4,11 @@
 
 # Mur
 
-Mur é um [[_wiki/racas/orc\|orc]] veterano da guarda de [[_wiki/personagens/milorsevogh_velshard\|Milorsevogh Velshard]], o braço bruto de uma tropa em que Mur quebra, [[_wiki/personagens/grub\|Grub]] corta e [[_wiki/personagens/grothar\|Grothar]] executa. Fala mais que o inseparável Grub, filosofa de modo atrapalhado e carrega uma coleção de pedras que revira, gira entre os dedos, recolhe onde encontra e empilha quando não há nada a quebrar.
+Mur é um [[_wiki/racas/orc\|orc]] jovem da guarda de [[_wiki/personagens/milorsevogh_velshard\|Milorsevogh Velshard]], o braço bruto de uma tropa em que Mur quebra, [[_wiki/personagens/grub\|Grub]] corta e [[_wiki/personagens/grothar\|Grothar]] executa. Fala mais que o inseparável Grub, filosofa de modo atrapalhado e carrega uma coleção de pedras que revira, gira entre os dedos, recolhe onde encontra e empilha quando não há nada a quebrar.
 
 ### Aparência
 
-Tem o tronco largo, coberto de cicatrizes que contam campanhas antigas. Empunha um porrete de meio quintal, forjado para quebrar muralhas, e a arma é quase uma assinatura sua.
+Tem o tronco largo e o peito monumental, com poucas cicatrizes. Empunha um porrete de meio quintal, forjado para quebrar muralhas, e a arma é quase uma assinatura sua.
 
 ### Papel
 

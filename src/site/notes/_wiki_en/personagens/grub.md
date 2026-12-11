@@ -4,7 +4,7 @@
 
 # Grub
 
-Grub is a veteran [[_wiki_en/racas/orc\|orc]] in [[_wiki_en/personagens/milorsevogh_velshard\|Milorsevogh Velshard]]’s guard, a dim-witted, gluttonous heavyweight who marches alongside his inseparable companion [[_wiki_en/personagens/mur\|Mur]] and answers to the chief of the guard, [[_wiki_en/personagens/grothar\|Grothar]]. Where Mur has a tongue and initiative, Grub has flesh, an axe, and silence: he speaks more when someone prods him than of his own accord, and what he says is usually so literal that no one knows whether it is a joke.
+Grub is a young [[_wiki_en/racas/orc\|orc]] in [[_wiki_en/personagens/milorsevogh_velshard\|Milorsevogh Velshard]]’s guard, a dim-witted, gluttonous heavyweight who marches alongside his inseparable companion [[_wiki_en/personagens/mur\|Mur]] and answers to the chief of the guard, [[_wiki_en/personagens/grothar\|Grothar]]. Where Mur has a tongue and initiative, Grub has flesh, an axe, and silence: he speaks more when someone prods him than of his own accord, and what he says is usually so literal that no one knows whether it is a joke.
 
 ### Appearance
 
@@ -12,7 +12,7 @@ He carries the protruding belly of someone who never refuses a meal and the buil
 
 ### Origin and role
 
-A veteran of Milor’s guard from the fort of [[_wiki_en/locais/kharurz\|Kharûrz]] like Mur, Grub serves out of habit and simple loyalty. He follows Grothar, follows Milor, follows Mur, and seeks no abstract reasons in this menu of allegiances. He is a soldier of presence: his worth lies in what he can withstand and what he can bring down. He venerates [[_wiki_en/panteao/thurgash\|Thûrgash]], the god of orc berserkers, and aspires to one day attain the bond ([[_wiki_en/magia/vinculum_daemonis\|Vinculum Daemonis]]) and the combat powers Grothar already possesses; so far he remains without a bond.
+A soldier in Milor’s guard, from the fort of [[_wiki_en/locais/kharurz\|Kharûrz]] like Mur, Grub serves out of habit and simple loyalty. He follows Grothar, follows Milor, follows Mur, and seeks no abstract reasons in this menu of allegiances. He is a soldier of presence: his worth lies in what he can withstand and what he can bring down. He venerates [[_wiki_en/panteao/thurgash\|Thûrgash]], the god of orc berserkers, and aspires to one day attain the bond ([[_wiki_en/magia/vinculum_daemonis\|Vinculum Daemonis]]) and the combat powers Grothar already possesses; so far he remains without a bond.
 
 ### Voice and method
 

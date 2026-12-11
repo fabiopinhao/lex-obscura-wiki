@@ -12,7 +12,7 @@ A capacidade é estratégica, e quem a domina vale muito. Sacerdotes e inquisido
 
 ### Triagem Imperial
 
-A mesma capacidade sustenta a triagem de talentos do [[_wiki/organizacoes/imperio_sombrio\|Império]]. Como o despertar do [[_wiki/magia/teru\|Teru]] é inato e imprevisível, detectá-lo é o único modo de encontrá-lo, e as academias arcanas recrutam e lapidam os que revelam o dom. A detecção também classifica os [[_wiki/conceitos/terminologia_essencial\|canalizadores]], termo imperial para os druidas, em três graus conforme a potência captada; o grau mede a intensidade da assinatura arcana, não o valor moral nem o perigo político de quem a porta.
+A mesma capacidade sustenta a triagem de talentos do [[_wiki/organizacoes/imperio_sombrio\|Império]]. Como o despertar do [[_wiki/magia/teru\|Teru]] é inato e imprevisível, detectá-lo é o único modo de encontrá-lo, e as academias arcanas recrutam e lapidam os que revelam o dom. A detecção também classifica os [[_wiki/conceitos/canalizador\|canalizadores]], termo imperial para os druidas e praticantes de magia verde, em três graus conforme a potência captada; o grau mede a intensidade da assinatura arcana, não o valor moral nem o perigo político de quem a porta.
 
 ### Limitações
 

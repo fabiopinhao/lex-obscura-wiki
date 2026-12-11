@@ -8,7 +8,7 @@ Kazem Vorgrath, chamado o Comando Ígneo, é conselheiro do [[_wiki/organizacoes
 
 ### Trajetória
 
-Vorgrath foi promovido a conselheiro depois que [[_wiki/personagens/arothistar\|Arothistar]] baniu as invocações vermelhas piromânticas. A manobra o elevou em status e, ao mesmo tempo, retirou sua capacidade de destruição em campo. Do general que resolvia problemas pelo fogo, passou à burocracia do Conselho.
+Vorgrath chegou ao Conselho por indicação do próprio [[_wiki/personagens/arothistar\|Arothistar]], e o motivo corre em duas versões. Numa, a cadeira veio pouco depois de um incidente com prisioneiros [[_wiki/racas/drul\|druls]] em [[_wiki/locais/ghol_drokh\|Ghol’Drokh]]: o caso chegou a ele e ao general [[_wiki/personagens/vekraal\|Vekraal]] pelas mãos do carrasco-mor, [[_wiki/personagens/milorsevogh_velshard\|Velshard]], que contivera o massacre, mas a história que circulou deu a Vorgrath o mérito. Noutra, foi promovido depois que Arothistar baniu as invocações vermelhas piromânticas, manobra que o elevou em status e, ao mesmo tempo, retirou sua capacidade de destruição em campo. Do general que resolvia problemas pelo fogo, passou à burocracia do Conselho.
 
 ### Atuação no Conselho
 

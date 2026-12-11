@@ -17,3 +17,7 @@ Thal’Serin shelters the elven resistance led by [[_wiki_en/personagens/koliah\
 ### Ancient Protection
 
 The forest is under an ancient pact: [[_wiki_en/panteao/vozrador\|Vozrador]] promised the [[_wiki_en/cosmologia/titas\|titans]], Morlgrund and [[_wiki_en/panteao/titania\|Titânia]], that the [[_wiki_en/organizacoes/imperio_sombrio\|Empire]] of the [[_wiki_en/racas/shadar\|Shadar]] would not burn Thal’Serin. It was also in Thal’Serin that [[_wiki_en/organizacoes/justiciares\|Justiciar]] [[_wiki_en/personagens/milorsevogh_velshard\|Milor]] swore his oath to Morlgrund.
+
+### Imperial Politics
+
+In the politics of the Empire, the forest owes its survival to an omission. Since before the Empire, the [[_wiki_en/organizacoes/templarios\|Templars]] have neglected it, with nothing in the [[_wiki_en/conceitos/lex_obscura_decreto\|Lex]] specifically concerning Sylvans, [[_wiki_en/racas/gerut\|Geruts]], and woods. Upon ascending to [[_wiki_en/locais/mor_severith\|Mor’Severith]], [[_wiki_en/personagens/arothistar\|Arothistar]] upheld many of the decisions the temples had made before him, and as a result no general moves troops into certain pockets of [[_wiki_en/locais/reinkard\|Reinkard]]. At the foot of the plateau, the arrangement sounds like an understanding between Morvgrad and its neighbor: the forest dies little by little while it offers no resistance.

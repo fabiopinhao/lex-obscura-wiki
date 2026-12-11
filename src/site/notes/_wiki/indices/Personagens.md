@@ -18,8 +18,8 @@ Ninguém neste Império é inocente. Alguns apenas ainda não foram julgados.
 ## Principais
 
 - [[_wiki/personagens/grothar\|Grothar]]: orc, capitão veterano da guarda de Milor
-- [[_wiki/personagens/grub\|Grub]]: orc veterano, dois machados gêmeos
-- [[_wiki/personagens/mur\|Mur]]: orc veterano, clava de grande porte
+- [[_wiki/personagens/grub\|Grub]]: orc jovem, dois machados gêmeos
+- [[_wiki/personagens/mur\|Mur]]: orc jovem, clava de grande porte
 - [[_wiki/personagens/syndrith_morghast\|Syndrith Morghast]]: drul ophideia, agente de campo
 - [[_wiki/personagens/fandegarron\|Fandegarrón]]: gnoll, veterano da Arena de Drakmur, guarda-costas
 - [[_wiki/personagens/tibaut\|Tibaut]]: worg informante, vasta rede de contatos em Morvgrad
@@ -41,7 +41,7 @@ Ninguém neste Império é inocente. Alguns apenas ainda não foram julgados.
 - [[_wiki/personagens/vyrensen\|Malachar Vyrensen]]: conselheiro, Coletor de Dívidas
 - [[_wiki/personagens/nyssira_avaroth\|Nyssira Avaroth]]: mãe de Nidzina, nobreza imperial
 - [[_wiki/personagens/zanzer\|Zanzer]]: ex-conselheiro, o Veneno Púrpura, caído em desgraça
-- [[_wiki/personagens/orvhal\|Orvhal]]: lorde provincial de Elenir, participante remoto do Conselho
+- [[_wiki/personagens/orvhal\|Orvhal]]: lorde provincial shadar de Elenir, participante remoto do Conselho
 - [[_wiki/personagens/quaz_har\|Quaz’har]]: diabrete mensageira da corte de Morvgrad
 
 ## Justiciares, Generais e Militares
@@ -114,7 +114,7 @@ Ninguém neste Império é inocente. Alguns apenas ainda não foram julgados.
 - [[_wiki/personagens/lorvaq_val_kir\|Lorvaq Val’Kir]]: frenim, místico de Neranthis
 - [[_wiki/personagens/xarn\|Xarn]]: shadar ancião, líder espiritual do Culto Sombrio, criador da Lex Obscura
 - [[_wiki/personagens/elzakar\|Elzakar]]: preceptor da Torre de Khargoth, Mestre-Arcanista do Terceiro Círculo
-- [[_wiki/personagens/voxmere\|Voxmere]]: pontífice do Templo de Velmorain
+- [[_wiki/personagens/voxmere\|Voxmere]]: pontífice shadar do Templo de Velmorain
 
 ## Corte de Mor’Severith
 

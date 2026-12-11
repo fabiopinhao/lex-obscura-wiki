@@ -12,7 +12,7 @@ The ability is strategic, and those who master it are highly valued. Hierophants
 
 ### Imperial Screening
 
-The same ability underpins talent screening in [[_wiki_en/organizacoes/imperio_sombrio\|the Empire]]. Since the awakening of [[_wiki_en/magia/teru\|Teru]] is innate and unpredictable, detecting it is the only way to find it, and arcane academies recruit and hone those who reveal the gift. Detection also classifies [[_wiki_en/conceitos/terminologia_essencial\|channelers]], the imperial term for druids, into three grades according to the power detected; the grade measures the intensity of the arcane signature, not the moral worth or political danger of its bearer.
+The same ability underpins talent screening in [[_wiki_en/organizacoes/imperio_sombrio\|the Empire]]. Since the awakening of [[_wiki_en/magia/teru\|Teru]] is innate and unpredictable, detecting it is the only way to find it, and arcane academies recruit and hone those who reveal the gift. Detection also classifies [[_wiki_en/conceitos/canalizador\|channelers]], the imperial term for druids and practitioners of green magic, into three grades according to the power detected; the grade measures the intensity of the arcane signature, not the moral worth or political danger of its bearer.
 
 ### Limitations
 

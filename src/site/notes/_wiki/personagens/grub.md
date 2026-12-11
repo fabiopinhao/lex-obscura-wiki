@@ -4,7 +4,7 @@
 
 # Grub
 
-Grub é um [[_wiki/racas/orc\|orc]] veterano da guarda de [[_wiki/personagens/milorsevogh_velshard\|Milorsevogh Velshard]], um peso bobalhão e comilão que marcha ao lado do inseparável [[_wiki/personagens/mur\|Mur]] e responde ao chefe de guarda [[_wiki/personagens/grothar\|Grothar]]. Onde Mur tem língua e iniciativa, Grub tem carne, machado e silêncio: fala mais quando alguém o cutuca do que por vontade própria, e o que diz costuma ser tão literal que ninguém sabe se é piada.
+Grub é um [[_wiki/racas/orc\|orc]] jovem da guarda de [[_wiki/personagens/milorsevogh_velshard\|Milorsevogh Velshard]], um peso bobalhão e comilão que marcha ao lado do inseparável [[_wiki/personagens/mur\|Mur]] e responde ao chefe de guarda [[_wiki/personagens/grothar\|Grothar]]. Onde Mur tem língua e iniciativa, Grub tem carne, machado e silêncio: fala mais quando alguém o cutuca do que por vontade própria, e o que diz costuma ser tão literal que ninguém sabe se é piada.
 
 ### Aparência
 
@@ -12,7 +12,7 @@ Carrega a barriga protuberante de quem nunca recusa uma refeição e o porte de 
 
 ### Origem e Papel
 
-Veterano da guarda de Milor, vindo do forte [[_wiki/locais/kharurz\|Kharûrz]] como Mur, Grub serve por hábito e lealdade simples. Segue Grothar, segue Milor, segue Mur, e nesse cardápio de fidelidades não procura motivos abstratos. É soldado de presença: vale pelo que aguenta e pelo que derruba. Venera [[_wiki/panteao/thurgash\|Thûrgash]], o deus dos berserkers órquicos, e aspira a um dia conquistar o vínculo ([[_wiki/magia/vinculum_daemonis\|Vinculum Daemonis]]) e os poderes de combate que Grothar já possui; até agora segue sem vínculo.
+Soldado da guarda de Milor, vindo do forte [[_wiki/locais/kharurz\|Kharûrz]] como Mur, Grub serve por hábito e lealdade simples. Segue Grothar, segue Milor, segue Mur, e nesse cardápio de fidelidades não procura motivos abstratos. É soldado de presença: vale pelo que aguenta e pelo que derruba. Venera [[_wiki/panteao/thurgash\|Thûrgash]], o deus dos berserkers órquicos, e aspira a um dia conquistar o vínculo ([[_wiki/magia/vinculum_daemonis\|Vinculum Daemonis]]) e os poderes de combate que Grothar já possui; até agora segue sem vínculo.
 
 ### Voz e Método
 
